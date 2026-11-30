@@ -249,6 +249,11 @@ def scrape_with_selenium(url, max_pages=None):
 
             # Find all petition links
             petition_links = soup.find_all('a', href=re.compile(r'^/p/[^/]+/?$'))
+            extracted = [extract_petition_from_card(l) for l in petition_links]
+            kept = [p for p in extracted if p]
+            print(f"page {page_num}: links={len(petition_links)} "
+                  f"dropped_by_extract={len(extracted) - len(kept)} "
+                  f"already_seen={sum(p['slug'] in seen_slugs for p in kept)}")
 
             # Extract petitions from this page
             page_petitions = []
@@ -397,8 +402,8 @@ def get_all_info(list_of_petitions, sleep_sec=0.5):
 
 def scrape_petitions(url,max_pages=None):
     if max_pages==None:
-        print("No max pages specified, defaulting to 10 pages")
-        max_pages=10
+        print("No max pages specified, defaulting to 200 pages")
+        max_pages=200
     else:
         pass
     list_of_petitions = get_petitions(url, max_pages=max_pages)
@@ -419,5 +424,4 @@ def scrape_petitions(url,max_pages=None):
     df = df.drop(columns=["url"], errors="ignore").assign(url=[p.get("url") for p in list_of_petitions])
     
     return(df)
-
 

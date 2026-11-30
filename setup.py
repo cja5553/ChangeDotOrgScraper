@@ -11,7 +11,7 @@ if os.path.exists(readme_path):
 else:
     long_description = ""
 
-VERSION = "0.1.5"
+VERSION = "0.1.7"
 DESCRIPTION = "Scrapes online petition data from change.org"
 
 setup(

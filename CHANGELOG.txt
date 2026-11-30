@@ -1,6 +1,10 @@
 Change Log
 ==========
 
+0.1.6 (11/30/2026)
+-------------------
+- Updates to the code in lieu of issues that causes it to scrape only some petitions for each page.
+
 0.0.9 (01/18/2026)
 -------------------
 - Updates to the entire code in lieu of structural changes to change.org.

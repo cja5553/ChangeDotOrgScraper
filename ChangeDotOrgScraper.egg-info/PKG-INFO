@@ -1,6 +1,6 @@
-Metadata-Version: 2.1
+Metadata-Version: 2.4
 Name: changedotorgscraper
-Version: 0.1.5
+Version: 0.1.6
 Summary: Scrapes online petition data from change.org
 Author: Charles Alba
 Author-email: alba@wustl.edu
@@ -16,6 +16,24 @@ Classifier: Operating System :: Microsoft :: Windows
 Requires-Python: >=3.8
 Description-Content-Type: text/markdown
 License-File: LICENSE
+Requires-Dist: requests
+Requires-Dist: beautifulsoup4
+Requires-Dist: lxml
+Requires-Dist: tqdm
+Requires-Dist: pandas
+Requires-Dist: selenium
+Requires-Dist: webdriver-manager
+Dynamic: author
+Dynamic: author-email
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: keywords
+Dynamic: license
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
 
 `changedotorgscraper` is an Python package that allows you to scrape online petition data from [change.org](https://www.change.org/).
 
