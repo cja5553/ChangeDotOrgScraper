@@ -1,4 +1,5 @@
 LICENSE
+README.md
 setup.py
 changedotorgscraper/__init__.py
 changedotorgscraper/changedotorgscraper.py
